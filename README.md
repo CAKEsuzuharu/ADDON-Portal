@@ -15,7 +15,7 @@ ADD:ON公式サイト。v10 UIをベースに、ADYGTA2公開リポジトリの�
 ## 配信表示の仕組み（ADYGTA2との共通仕様）
 
 旧リポジトリ `CAKEsuzuharu/ADYGTA2-Portal-Public` と同じ
-`https://api.adygta2.jp/streams` をブラウザから取得します。独立した監視バックエンドを**新規作成しません**。
+`https://api.add-on.stream/streams` をブラウザから取得します。独立した監視バックエンドを**新規作成しません**。
 既存の監視・認証・Cronスケジュールは変更せずに利用してください。
 
 - `status: "LIVE"` のYouTube/Twitchのみ表示し、総視聴者数と配信件数を集計
@@ -26,7 +26,7 @@ ADD:ON公式サイト。v10 UIをベースに、ADYGTA2公開リポジトリの�
 - タブ表示中は90秒ごとに情報を再取得（バックエンドの5分更新とは別）
 - 取得不能時はエラー表示。旧サイトのデモ配信カードや古い静的JSONは表示しません
 
-**注意:** このリポジトリに配信監視のAPIキーやcronを複製しません。API側の監視対象が旧ADYGTA2のままだと、その配信が表示されます。ADD:ON参加者への監視対象変更は既存バックエンド側で行う必要があります。`api.adygta2.jp` のCORS設定が `adygta2.jp` のみ許可する場合、新しい `https://add-on.site` も許可してください。現在のWorkerやCronの稼働状態はこのリポジトリだけでは検証できません。
+**注意:** このリポジトリに配信監視のAPIキーやcronを複製しません。API側の監視対象が旧ADYGTA2のままだと、その配信が表示されます。ADD:ON参加者への監視対象変更は既存バックエンド側で行う必要があります。`api.add-on.stream` のCORS設定が `adygta2.jp` のみ許可する場合、新しい `https://add-on.site` も許可してください。現在のWorkerやCronの稼働状態はこのリポジトリだけでは検証できません。
 
 ## Cloudflare Pages への接続
 
