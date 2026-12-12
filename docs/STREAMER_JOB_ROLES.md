@@ -5,7 +5,7 @@
 1. `ADDON-Portal-Bot` リポジトリのDiscord Botが30分ごとに、対象サーバーの選択ロールをGoogle Sheetsの `streamers!E:E` (`roles`) に更新する
 2. 配信監視の既存Cloudflare Worker `adygta-streams` が、従来と同じ `GOOGLE_SHEET_CSV_URL` で `streamers` 一覧を取得する。CSV列は `enabled,name,platform,id,roles`
 3. Workerが `platform + channel ID` によりロールを配信データへ統合し、既存 `STREAMS_KV` の `streams` に保存する
-4. 公式サイトの `js/portal-streams.js` は `https://api.adygta2.jp/streams` に含まれる `streams[].roles` を直接表示する
+4. 公式サイトの `js/portal-streams.js` は `https://api.add-on.stream/streams` に含まれる `streams[].roles` を直接表示する
 
 `roles` は例として `["警察", "救急隊"]`。空のときは `[]`。
 
