@@ -5,7 +5,7 @@
 3. Framework preset: `None`、Build command: （空欄）、Build output directory: `.`、Production branch: `main` に設定。
 4. 発行された `*.pages.dev` でトップ、企画、配信、応募案内と各リンクを検証する。
 5. Workers & Pages の該当Pages → Custom domains → `add-on.site` を設定。対象ドメインのDNSが別管理なら案内に従ってCloudflare DNSへ切り替える（既存の他サービスのDNSレコードを消さない）。
-6. `https://add-on.site` で配信一覧を確認する。APIがCORSエラーになる場合は**既存の** `api.adygta2.jp/streams` 側で `Access-Control-Allow-Origin: https://add-on.site` などを設定（必要なら旧ドメインも許可）。
+6. `https://add-on.site` で配信一覧を確認する。APIがCORSエラーになる場合は**既存の** `api.add-on.stream/streams` 側で `Access-Control-Allow-Origin: https://add-on.site` などを設定（必要なら旧ドメインも許可）。
 7. ADYGTA2公開サイトを停止するのは上記確認の後。旧Pagesと配信API/Workerの紐付け、DNS、cron、KVを確認してから旧サイト側のカスタムドメインを解除するなどの方法を選ぶ。WorkerとAPIルートは削除しない。
 
 ## 既存配信システムについて
