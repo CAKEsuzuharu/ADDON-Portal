@@ -8,7 +8,7 @@
 
   // The same live monitoring API as ADYGTA2; no duplicate polling Worker/cron here.
   // The monitoring source must be configured separately to cover the current ADD:ON participants.
-  const API = 'https://api.adygta2.jp/streams';
+  const API = 'https://api.add-on.stream/streams';
   const MAX_AGE_MS = 30 * 60 * 1000;
   const HOME_STREAM_LIMIT_DESKTOP = 4;
   const HOME_STREAM_LIMIT_MOBILE = 4;
