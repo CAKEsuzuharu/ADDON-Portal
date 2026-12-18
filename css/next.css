@@ -20,21 +20,15 @@
 .next-copy p {color:var(--secondary);line-height:2;font-size:14px;margin:14px 0 0}
 .next-art {
   display:grid;place-items:center;overflow:hidden;
-  background:linear-gradient(#abef810d 1px,transparent 1px) center/32px 32px,
-    linear-gradient(90deg,#abef810d 1px,transparent 1px) center/32px 32px,
-    radial-gradient(circle,#36582c,#09110b 73%);
+  background:radial-gradient(ellipse at 50% 74%,#235054,#102529 62%,#0d1b1c);
 }
-.rim {
-  width:min(68%,300px);aspect-ratio:1;border-radius:50%;position:relative;
-  background:radial-gradient(circle,#121a16 9%,#90bb77 10%,#343d36 12%,transparent 13% 53%,#131916 54%,#9eaf99 56%,#39443b 58%,#0b0e0c 59%,#171e18 67%,#080c09 70%),
-    repeating-conic-gradient(from -5deg,#abbba5 0deg,#4a5548 3deg,#242f26 10deg,#0c120e 11deg 36deg);
-  box-shadow:0 16px 34px #0009,0 0 0 1px #adffa955;
-}
-.rim:after {content:"";position:absolute;inset:-7%;border:1px dashed #aaff7966;border-radius:50%}
+.sail-sketch {width:100%;display:block;color:#b9e8df}
+.hero-side .sail-sketch {position:absolute;top:50%;transform:translateY(-50%);opacity:.45}
+.dev-note {margin-top:24px;border-top:1px solid var(--line-strong);padding-top:20px;font-size:14px;color:var(--green-soft)}
+.dev-note p {margin-top:6px}
 @media(max-width:760px){
   .next-panel {grid-template-columns:1fr}
-  .next-art {height:190px}
-  .rim {width:150px}
+  .next-art .sail-sketch {height:170px}
   .next-title {font-size:13vw}
   .next-copy h2 {font-size:8vw}
 }
