@@ -117,7 +117,7 @@
       '</a>';
     const markup = live.length
       ? live.slice(0, limit).map(card).join('') + (onMobile ? '' : directoryCard)
-      : message(errorMessage || '現在配信中のメンバーはいません。', !!errorMessage);
+      : message(errorMessage || '現在、ADD:ON関連配信はありません。', !!errorMessage);
 
     // デスクトップは4配信 + 5枠目の一覧カード、スマホは4配信 + 下部リンク。
     // 配信0件のときも下部の一覧リンクへ移動できるようにする。
@@ -170,7 +170,7 @@
     if (viewersTotal) viewersTotal.textContent = live.reduce((sum, s) => sum + number(s.viewers), 0).toLocaleString('ja-JP');
     const empty = errorMessage || (activeRole
       ? `${activeRole}に該当する配信は現在ありません。`
-      : '現在配信中のメンバーはいません。');
+      : '現在、ADD:ON関連配信はありません。');
     if (grid) {
       renderCards(filtered.length ? filtered.map(card).join('') : message(empty, !!errorMessage), filtered.length > 0, replay);
     }
