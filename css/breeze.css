@@ -140,3 +140,16 @@ body,.home-navigator,.entry-page{background:var(--chart),#e6eff6;background-size
 .action-link:hover .action-arrow,.home-stream-more:hover span{translate:3px -3px}
 }
 @media(prefers-reduced-motion:reduce){.home-hero *{animation:none!important}}
+
+/* Match the photo wash used on the team page. */
+[data-page="projects"] .page-banner { --banner-photo: url('../assets/hero-1.jpg'); }
+[data-page="streams"] .page-banner { --banner-photo: url('../assets/hero-2.jpg'); }
+:is([data-page="projects"],[data-page="streams"]) .page-banner {
+  --banner-wash: linear-gradient(90deg, #f9fcfc 4%, rgba(255,255,255,.93) 36%, rgba(255,255,255,.61) 68%, rgba(255,255,255,.53));
+  background: var(--banner-wash), var(--banner-photo) center 46% / cover no-repeat;
+}
+@media (max-width:680px) {
+  :is([data-page="projects"],[data-page="streams"]) .page-banner {
+    --banner-wash: linear-gradient(90deg, rgba(255,255,255,.93), rgba(255,255,255,.70));
+  }
+}
