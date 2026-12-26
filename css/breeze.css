@@ -1,0 +1,46 @@
+:root{--bg:#fff;--bg-2:#f1f9fa;--panel:#fff;--panel-2:#edf9f8;--green:#007b70;--green-soft:#087664;--gold:#946300;--radius:14px;--lime:#93df43}
+body{font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif}
+.site-header,.site-header.is-scrolled,.menu-open .site-header,.mobile-nav{background:#fffffffa;box-shadow:0 3px 18px #154e6510;border-color:#dcebef}
+.site-header .brand,.nav-links a,.mobile-nav a,.hero-copy p,.hero-bottom-inner,.hero-bottom-type{color:#183d48}
+.brand-colon,.end-colon{color:#70bc25}
+.nav-entry,.mobile-nav .nav-entry,.action-link.action-link--primary{background:var(--lime);border-color:transparent;color:#123837;border-radius:30px;box-shadow:0 4px 0 #66b62a}
+.action-link{border-radius:30px;background:white;color:#164754}
+.action-link--primary::before,.nav-entry:hover{background:#b5f56e;color:#15353e}
+.action-link:hover,.action-link:hover .action-arrow{color:white}
+.action-link--primary:hover,.action-link--primary:hover .action-arrow,.action-link--primary .action-arrow{color:#15353e}
+.home-hero{background:linear-gradient(118deg,#fff 10%,#f1fcff 53%,#dbfaf3);min-height:0}
+.home-hero:before,.hero-scene,.hero-light{display:none}
+.hero-grid{background-size:42px 42px;mask-image:linear-gradient(110deg,#0003,#000)}
+.home-hero-inner{grid-template-columns:1fr 1.12fr;min-height:0;padding-block:clamp(38px,5vw,84px);gap:12px}
+.home-hero .hero-side{display:grid;place-items:center;position:relative;inset:auto;opacity:1;min-height:0;height:auto;width:100%;transform:none}
+.voyage{width:100%;filter:drop-shadow(0 20px 20px #0d7a9220)}
+.hero-content h1{margin:0}.next-title{font-size:clamp(52px,7.3vw,106px);color:#123849;letter-spacing:-.06em;font-weight:950}
+.next-title b{color:#008a82}
+.hero-rule{height:4px;width:64px;border-radius:4px;background:var(--lime);opacity:1}
+.hero-copy strong{display:block;font-size:clamp(17px,1.55vw,24px);letter-spacing:.02em;line-height:1.5;margin-bottom:6px}
+.hero-bottom{background:#ffffffcb;border-color:var(--line)}
+.hero-bottom-type:hover{color:var(--green)}
+.status-indicator i,.status-dot,.header-progress{background:#7acc32}
+.section-pad{padding-block:clamp(48px,6vw,90px)}
+.section-heading h2{letter-spacing:-.025em;font-size:clamp(28px,3vw,42px)}
+.home-live,.entry-page{background:#fff}
+.home-navigator,.page-banner{background:linear-gradient(115deg,#eef9ff,#eafcf3)}
+.live-summary,.empty-state,.entry-ribbon,.entry-announcement,.next-panel,.project-feature,.home-project-teaser>a,.stream-card,.feature-explorer,.job-group{border-radius:16px;border:1px solid #d6e9eb;box-shadow:0 7px 22px #1a74850b;background:white}
+.next-panel,.project-feature,.stream-card,.entry-ribbon{overflow:hidden}
+.next-art,.home-project-teaser .teaser-next{background:linear-gradient(110deg,#def9ee,#def4ff)}
+.next-art .sail-sketch{color:#07858b}
+.teaser-history,.project-media,.detail-hero-art,.about-project-art{background:#173c43!important;border-radius:14px}
+.home-project-teaser .teaser-history,.teaser-history span,.teaser-history .teaser-note,.project-media .project-media-label{color:white}
+.teaser-history i{color:var(--lime)}
+.detail-hero-backdrop{opacity:.12}
+.footer{background:#eaf5f6}
+.menu-toggle span{background:#15353e}
+@media(max-width:800px){
+.home-hero-inner{display:flex;flex-direction:column;padding-block:22px 35px;gap:6px}
+.home-hero .hero-side{order:-1;width:min(74%,320px);margin:auto}
+.hero-content{width:100%;text-align:center}.hero-rule{display:none}
+.next-title{font-size:clamp(28px,9.7vw,64px);padding:.35em 0}.next-title b{display:inline}
+.hero-buttons{justify-content:center;margin-top:18px}.hero-buttons .action-link{min-width:0;gap:8px;padding:10px 14px;font-size:12px}
+.hero-copy p{margin:auto;font-size:13px}.hero-copy strong{font-size:clamp(15px,4.6vw,21px)}
+}
+.home-hero .hero-side{z-index:1}.home-hero .hero-content{min-width:0}.home-hero-inner{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr)}.job-filters button.is-active,.job-filters button:hover,.feature-option.is-active{background:#dff6ee;color:#0d5149}.nav-links a:hover,.mobile-nav a:hover{color:#00695c}.nav-entry:hover{color:#123837}.teaser-history:hover span{color:#b8f47e}

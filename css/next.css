@@ -20,9 +20,9 @@
 .next-copy p {color:var(--secondary);line-height:2;font-size:14px;margin:14px 0 0}
 .next-art {
   display:grid;place-items:center;overflow:hidden;
-  background:radial-gradient(ellipse at 50% 74%,#235054,#102529 62%,#0d1b1c);
+  background:radial-gradient(ellipse at 50% 74%,#9ed5d3,#edf7f8 62%,#f9fcfc);
 }
-.sail-sketch {width:100%;display:block;color:#b9e8df}
+.sail-sketch {width:100%;display:block;color:#007b70}
 .hero-side .sail-sketch {position:absolute;top:50%;transform:translateY(-50%);opacity:.45}
 .dev-note {margin-top:24px;border-top:1px solid var(--line-strong);padding-top:20px;font-size:14px;color:var(--green-soft)}
 .dev-note p {margin-top:6px}
@@ -41,14 +41,14 @@
 .teaser-next,.home-project-teaser .teaser-about {grid-column:1/-1}
 .teaser-next {
   display:flex;align-items:center;flex-wrap:wrap;gap:16px;padding:28px;
-  border:1px solid var(--line-strong);background:linear-gradient(115deg,#122930,#18372d);
+  border:1px solid var(--line-strong);background:linear-gradient(115deg,#edf7f8,#d7eff0);
   color:var(--green-soft);font-size:13px;
 }
 .teaser-next .teaser-note {margin:0}
 .teaser-next strong {margin-right:auto;font:900 clamp(24px,4vw,48px)/1 Arial,sans-serif;letter-spacing:-.06em;color:var(--text)}
 .teaser-next:hover {border-color:var(--green)}
 .home-project-teaser .teaser-history {gap:10px;min-width:0}
-.teaser-history .teaser-note,.project-index-section .project-media-label {color:#bfcbc2;font-size:12px}
+.teaser-history .teaser-note,.project-index-section .project-media-label {color:#34565e;font-size:12px}
 .teaser-history .archive-date {margin:0}
 .teaser-history img {height:112px}
 .project-index-section .project-feature {grid-template-columns:1fr;grid-template-rows:auto 1fr;min-height:0;margin:0;min-width:0}

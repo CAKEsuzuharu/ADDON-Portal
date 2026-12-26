@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 490">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#64d7ed"/><stop offset="1" stop-color="#d8fff1"/></linearGradient>
+<linearGradient id="sea" x2=".3" y2="1"><stop stop-color="#19c4cd"/><stop offset="1" stop-color="#047eac"/></linearGradient>
+<clipPath id="c"><circle cx="310" cy="250" r="215"/></clipPath></defs>
+<circle cx="310" cy="250" r="233" stroke="#46baba" stroke-dasharray="2 9" fill="none"/>
+<g clip-path="url(#c)">
+<rect width="600" height="490" fill="url(#sky)"/>
+<circle cx="431" cy="144" r="49" fill="#fff7a1"/>
+<path fill="white" opacity=".86" d="M60 193h215q-10-22-45-19-15-55-69-30-12-9-35-2zM378 217h181v-68q-51-15-81 28-44-5-49 24-36-3-51 16"/>
+<path fill="#7ecccf" d="M0 321l115-73 58 36 37-10 100 49 112-50 22 6 70-44 86 50v60H0"/>
+<path fill="#389faa" d="M0 303l133-22 74 33 154 9 123-27 116-30v70H0"/>
+<path fill="url(#sea)" d="M0 318h600v170H0z"/>
+<path fill="#80f1e5" d="M0 329h285L0 345zm600-4-220 12 220 5zM99 407l312-25-121 20 245-13-340 51z"/>
+<path stroke="white" stroke-width="3" d="M104 360h90m220-7h84M197 422h63m77-8h44m-87 22h41"/>
+</g>
+<g fill="none" stroke="#177387" stroke-width="4" stroke-linecap="round"><path d="M146 112q14-1 21 10 4-15 21-19m12-24q9 0 14 6 5-11 13-10M308 62v270"/></g>
+<path fill="#8cde39" d="M309 62l70 14-70 15z"/>
+<path fill="#fff" d="M300 86Q255 203 143 307Q216 286 300 299ZM321 115Q431 217 455 299Q392 276 322 296Q349 211 321 115"/>
+<path fill="#d5f4f5" d="M300 86Q273 220 214 290l86 9zM321 115q67 93 77 172l-76 9q27-85-1-181"/>
+<path fill="#85d632" d="M172 278l128-27v19l-145 26z"/>
+<path fill="#143e54" d="M136 318q163 13 337-15l-65 55H192z"/>
+<path fill="#fff" d="M139 317q175 12 335-15l-14 14q-188 26-307 11z"/>
+<path fill="#a1e74d" d="M171 343h255l-18 15H192z"/>
+<path fill="white" d="M53 356q119 22 205-5l-11 10q90-18 147-6 50-1 101-29l-38 30 107-17q-96 47-211 33l-202 14 62-13z"/>
+<path fill="#39b7bd" d="M44 223q101-5 131-18-24 20-131 18m385-2q131-13 137-32 6 25-137 32"/>
+</svg>
