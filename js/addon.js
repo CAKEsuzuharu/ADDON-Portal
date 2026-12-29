@@ -163,3 +163,20 @@
     }));
   }
 })();
+
+
+// 企画公開時は true に変更。予告期間は ADD:ON の文字を維持する。
+(() => {
+  const showCurrentLogo = false;
+  if (!showCurrentLogo) return;
+
+  document.querySelectorAll('.portal-welcome-brand, a.brand').forEach(slot => {
+    const image = new Image();
+    image.alt = 'ADD:ON';
+    image.style.cssText = slot.matches('a')
+      ? 'width:94px;height:48px;object-fit:contain'
+      : 'width:100%;height:100%;object-fit:contain';
+    image.onload = () => slot.replaceChildren(image);
+    image.src = 'https://assets.add-on.stream/logos/current_logo.png';
+  });
+})();
