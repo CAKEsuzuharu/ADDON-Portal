@@ -171,10 +171,21 @@ body,.home-navigator,.entry-page{background:var(--chart),#e6eff6;background-size
 .detail-actions .project-x:hover,.detail-actions .project-x:hover .action-arrow{color:#000;background:#fff}
 .detail-actions .project-x:focus-visible{outline:3px solid #000;outline-offset:4px}
 
-/* Completed projects */
-[data-page="projects"] .project-media .project-media-label.is-ended{
-  top:16px;left:16px;padding:5px 9px 5px 10px;
-  background:rgb(10 23 30 / 82%);color:#fff;
-  border-left:3px solid #ff5968;border-radius:0 3px 3px 0;
-  font-family:inherit;font-size:11px;font-weight:600;line-height:1.4;letter-spacing:.09em;
+/* Project cards */
+@media(min-width:1080px){
+  .project-index-section>.container{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .project-index-section .project-description h2{font-size:clamp(24px,2.35vw,34px)}
 }
+.project-feature--new{scroll-margin-top:110px}
+.project-feature--new:hover{transform:none;border-color:var(--line)}
+.project-feature--new .sail-sketch{position:absolute;width:100%;height:95%;inset:4% 0 auto}
+.project-statuses{position:absolute;inset:16px 16px auto;display:flex;flex-wrap:wrap;gap:6px}
+.project-status{
+  padding:5px 9px 5px 10px;background:rgb(10 23 30 / 82%);color:#fff;
+  border-left:3px solid var(--status-color,#fff);border-radius:0 3px 3px 0;
+  font-size:11px;font-weight:600;line-height:1.4;letter-spacing:.09em;
+}
+.project-status.is-ended{--status-color:#ff5968}
+.project-status.is-development{--status-color:#53d5ff}
+.project-status.is-live{--status-color:#61ed96}
+.project-status.is-recruiting{--status-color:#ffca54}
