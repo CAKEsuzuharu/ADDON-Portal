@@ -163,3 +163,10 @@ body,.home-navigator,.entry-page{background:var(--chart),#e6eff6;background-size
   background: var(--banner-wash), var(--banner-photo) 54% 65% / cover no-repeat;
   animation:none;
 }
+
+/* Project hashtag links */
+.detail-actions .action-link.project-x{background:#000;color:#fff;border:1px solid #000;box-shadow:none;gap:12px}
+.detail-actions .project-x::before{background:#fff}
+.detail-actions .project-x .action-arrow{color:inherit}
+.detail-actions .project-x:hover,.detail-actions .project-x:hover .action-arrow{color:#000;background:#fff}
+.detail-actions .project-x:focus-visible{outline:3px solid #000;outline-offset:4px}
