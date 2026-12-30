@@ -172,9 +172,19 @@ body,.home-navigator,.entry-page{background:var(--chart),#e6eff6;background-size
 .detail-actions .project-x:focus-visible{outline:3px solid #000;outline-offset:4px}
 
 /* Project cards */
-@media(min-width:1080px){
-  .project-index-section>.container{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .project-index-section .project-description h2{font-size:clamp(24px,2.35vw,34px)}
+.project-index-section .project-feature:has(.project-status:is(.is-development,.is-live,.is-recruiting)){
+  grid-column:1 / -1;order:-1;
+}
+@media(min-width:701px){
+  .project-index-section .project-feature:has(.project-status:is(.is-development,.is-live,.is-recruiting)){
+    grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;
+  }
+  .project-index-section .project-feature:has(.project-status:is(.is-development,.is-live,.is-recruiting)) .project-media{
+    height:100%;min-height:clamp(240px,25vw,340px);
+  }
+  .project-index-section .project-feature:has(.project-status:is(.is-development,.is-live,.is-recruiting)) .project-description{
+    border-top:0;border-left:1px solid var(--line);justify-content:center;padding:clamp(24px,4vw,56px);
+  }
 }
 .project-feature--new{scroll-margin-top:110px}
 .project-feature--new:hover{transform:none;border-color:var(--line)}
