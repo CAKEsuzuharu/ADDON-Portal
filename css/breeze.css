@@ -94,7 +94,7 @@ body,.home-navigator,.entry-page{background:var(--chart),#e6eff6;background-size
 .home-project-teaser>a,.project-feature,.entry-ribbon,.next-panel,.stream-card,.feature-explorer,.job-group{border-radius:6px}
 .home-project-teaser .teaser-next,.next-art,.page-banner{background:var(--chart),linear-gradient(115deg,#d0e9fc,#cee9ef 55%,#cad4fa);background-size:32px 32px,32px 32px,cover}
 .home-project-teaser .teaser-next{border-left:5px solid #316fdb}
-.home-project-teaser .teaser-about{border-left:5px solid #f2a536;background:#f9f5ec}
+.home-project-teaser .teaser-about{border-left:5px solid #93ce38;background:#f3fae8}
 .home-project-teaser .teaser-history:first-of-type,.home-project-teaser .teaser-history{background:#132c43!important}
 .home-project-teaser .teaser-history+.teaser-history{background:#282849!important}
 .home-entry,.footer{background:#d8e4ef}
@@ -199,3 +199,25 @@ body,.home-navigator,.entry-page{background:var(--chart),#e6eff6;background-size
 .project-status.is-ended{--status-color:#ff5968}
 .project-status.is-development{--status-color:#ffda49}
 .project-status:is(.is-live,.is-recruiting,.is-upcoming,.is-active){--status-color:#539fff}
+
+.home-project-teaser .mini-project{display:grid;grid-template-rows:164px auto;min-width:0;transition:transform .2s}
+.mini-project:hover{transform:translateY(-3px)}
+.mini-project .project-media{border-radius:0;min-height:0;padding:36px 12px 8px}
+.mini-project .project-media :is(img,svg){position:absolute;top:32px;height:122px;width:80%;object-fit:contain}
+.mini-title{display:flex;align-items:center;padding:16px 20px;font-size:18px;font-weight:850}
+.mini-title i{margin-left:auto;font-style:normal;color:#007b70}
+.mini-project:has(.project-status:not(.is-ended)){grid-column:1/-1;order:-1;margin-bottom:12px}
+@media(min-width:701px){
+.home-project-teaser .mini-project:has(.project-status:not(.is-ended)){grid-template-columns:34% 1fr;grid-template-rows:180px}
+.mini-project:has(.project-status:not(.is-ended)) .mini-title{font-size:clamp(22px,3vw,38px);letter-spacing:-.04em;padding:0 6%}
+}
+.home-project-teaser .teaser-about::after{color:#86bd394a}
+.city-guide{scroll-margin-top:72px;background:#f1f8fa}
+.city-guide p{font-size:15px;line-height:1.95;color:#34565e;margin:0}
+.city-guide h3{font-size:22px;margin:0 0 10px}
+.city-scenes,.city-jobs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 36px;margin:24px 0 36px}
+.city-group{border-top:1px solid #bdd8dd;padding-top:14px}
+.city-group h4{margin:0 0 4px;color:#006d69;font-size:16px}
+@media(max-width:700px){.city-scenes,.city-jobs{grid-template-columns:1fr}}
+.job-group-intro h2{font-size:clamp(24px,3vw,27px);margin:14px 0 8px;letter-spacing:-.045em;line-height:1.3}
+.mini-project .project-media{height:100%}
