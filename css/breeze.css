@@ -172,17 +172,18 @@ body,.home-navigator,.entry-page{background:var(--chart),#e6eff6;background-size
 .detail-actions .project-x:focus-visible{outline:3px solid #000;outline-offset:4px}
 
 /* Project cards */
-.project-index-section .project-feature:has(.project-status:is(.is-development,.is-live,.is-recruiting)){
-  grid-column:1 / -1;order:-1;
+.project-index-section .project-feature .project-media{border-radius:0}
+.project-index-section .project-feature:has(.project-status:is(.is-development,.is-live,.is-recruiting,.is-upcoming,.is-active)){
+  grid-column:1 / -1;order:-1;margin-bottom:clamp(10px,1.5vw,20px);
 }
 @media(min-width:701px){
-  .project-index-section .project-feature:has(.project-status:is(.is-development,.is-live,.is-recruiting)){
-    grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;
+  .project-index-section .project-feature:has(.project-status:is(.is-development,.is-live,.is-recruiting,.is-upcoming,.is-active)){
+    grid-template-columns:34% minmax(0,1fr);grid-template-rows:auto;
   }
-  .project-index-section .project-feature:has(.project-status:is(.is-development,.is-live,.is-recruiting)) .project-media{
+  .project-index-section .project-feature:has(.project-status:is(.is-development,.is-live,.is-recruiting,.is-upcoming,.is-active)) .project-media{
     height:100%;min-height:clamp(240px,25vw,340px);
   }
-  .project-index-section .project-feature:has(.project-status:is(.is-development,.is-live,.is-recruiting)) .project-description{
+  .project-index-section .project-feature:has(.project-status:is(.is-development,.is-live,.is-recruiting,.is-upcoming,.is-active)) .project-description{
     border-top:0;border-left:1px solid var(--line);justify-content:center;padding:clamp(24px,4vw,56px);
   }
 }
@@ -196,6 +197,5 @@ body,.home-navigator,.entry-page{background:var(--chart),#e6eff6;background-size
   font-size:11px;font-weight:600;line-height:1.4;letter-spacing:.09em;
 }
 .project-status.is-ended{--status-color:#ff5968}
-.project-status.is-development{--status-color:#53d5ff}
-.project-status.is-live{--status-color:#61ed96}
-.project-status.is-recruiting{--status-color:#ffca54}
+.project-status.is-development{--status-color:#ffda49}
+.project-status:is(.is-live,.is-recruiting,.is-upcoming,.is-active){--status-color:#539fff}
