@@ -53,7 +53,8 @@ body,.home-navigator,.entry-page{background:var(--chart),#e6eff6;background-size
 .site-header .nav-links{background:none;border:0;box-shadow:none}
 .site-header .nav-links a:is([aria-current],:hover){background:#3b648370;color:#bcf5ff}
 .site-header .nav-links a:after,.header-progress{background:linear-gradient(90deg,#abea49,#28def5,#828aff)}
-.site-header .menu-toggle span{background:white}
+.site-header .menu-toggle{background:#edf7f8}
+.site-header .menu-toggle span{background:#10243b;width:21px;height:2.5px}
 .site-header .brand:before,.brand-colon{color:#9fe342}
 .footer .brand-colon{color:#297a70}
 .nav-entry,.action-link,.action-link.action-link--primary,.home-stream-more,.mobile-nav .nav-entry{border-radius:6px;box-shadow:none}
